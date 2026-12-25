@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BIOTRACE MCQ Practice | NEET Biology by Dr Prince Namdeo</title>
+<meta name="description" content="Solve 3800 BIOTRACE NEET Biology MCQs chapter-wise. Custom module, timer, NEET marking, explanations.">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="wrap nav"><a class="logo" href="#" onclick="show('home');return false">🧬 BIOTRACE</a><nav><button onclick="show('home')">Chapters</button><button onclick="show('custom')">Custom Module</button></nav></div></header>
+<main class="wrap">
+<section id="home">
+<div class="hero"><h1>NEET Biology MCQ Practice</h1><p>3,800 MCQs • 19 Chapters • Class XI • By Dr Prince Namdeo</p><p class="sub">Trace Every Line. Master Every Concept.</p>
+<button class="primary big" onclick="show('custom')">🎯 Create Custom Module</button></div>
+<h2>Chapter-wise Practice</h2><div id="chapters" class="grid"></div>
+</section>
+<section id="custom" class="hidden"><h1>Custom Module</h1>
+<div class="card"><label>Module name <input id="modName" value="My Custom Module"></label>
+<h3>Select chapters</h3><div class="row"><button onclick="selectAll(true)">Select all</button><button onclick="selectAll(false)">Clear</button><span id="pool"></span></div>
+<div id="customChapters" class="checks"></div>
+<div class="row fields"><label>Questions <input id="qCount" type="number" value="50" min="5" max="3800"></label>
+<label>Timer (minutes, 0 = no timer) <input id="timerMin" type="number" value="60" min="0" max="600"></label>
+<label><input id="shuffle" type="checkbox" checked> Shuffle questions</label></div>
+<p class="sub">NEET marking: +4 correct, −1 wrong, 0 skipped</p>
+<button class="primary big" onclick="startCustom()">Start Module ▶</button></div></section>
+<section id="quiz" class="hidden">
+<div class="quiztop"><div><b id="quizTitle"></b><div id="progressText" class="sub"></div></div><div id="timer" class="timer"></div></div>
+<div class="bar"><div id="barFill"></div></div>
+<div class="quizlayout"><div class="card grow"><div id="qMeta" class="sub"></div><h2 id="qText"></h2><div id="options"></div>
+<div class="row"><button onclick="prevQ()">← Previous</button><button onclick="toggleMark()" id="markBtn">☆ Mark for review</button><button onclick="clearAns()">Clear</button><button class="primary" onclick="nextQ()">Next →</button></div></div>
+<aside class="card palette"><h3>Questions</h3><div id="palette"></div><button class="danger big" onclick="submitQuiz()">Submit Test</button></aside></div></section>
+<section id="result" class="hidden"><div class="hero"><h1 id="scoreTitle"></h1><p id="scoreLine"></p><div class="row center"><button class="primary" onclick="show('home')">Home</button><button onclick="retry()">Retry same module</button></div></div>
+<div class="row"><button onclick="filterReview('all')">All</button><button onclick="filterReview('wrong')">Wrong / Skipped</button><button onclick="filterReview('correct')">Correct</button></div>
+<div id="review"></div></section>
+</main><footer>BIOTRACE • NEET UG Biology Question Bank • Dr Prince Namdeo</footer>
+<script src="app.js"></script></body></html>
