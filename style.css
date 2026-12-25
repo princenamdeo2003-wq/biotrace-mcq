@@ -14,3 +14,5 @@ input[type=number],input:not([type]){padding:9px;border:1px solid #bbb;border-ra
 .opt{display:block;width:100%;text-align:left;margin:10px 0;padding:15px;font-size:16px}.opt.sel{background:#dff3e7;border-color:#0b5d3b}
 .reviewq{margin:12px 0}.correct{border-left:6px solid #12805c}.wrong{border-left:6px solid #c62828}.exp{background:#f4f8f5;padding:12px;border-radius:10px}
 footer{text-align:center;padding:28px;opacity:.7}@media(max-width:760px){.quizlayout{flex-direction:column}.palette{width:100%;position:static}.hero{padding:22px}}
+
+.btn{display:inline-block;padding:10px 16px;border:1px solid #b9d6c4;background:#fff;border-radius:10px;font-weight:600;color:#12261a;text-decoration:none}.btn.primary{background:#0b5d3b;color:#fff;border-color:#0b5d3b}nav{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}@media(max-width:760px){.nav{flex-direction:column;gap:8px}nav{justify-content:center}}

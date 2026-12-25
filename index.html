@@ -2,13 +2,16 @@
 <title>BIOTRACE MCQ Practice | NEET Biology by Dr Prince Namdeo</title>
 <meta name="description" content="Solve 3800 BIOTRACE NEET Biology MCQs chapter-wise. Custom module, timer, NEET marking, explanations.">
 <link rel="stylesheet" href="style.css"></head><body>
-<header><div class="wrap nav"><a class="logo" href="#" onclick="show('home');return false">🧬 BIOTRACE</a><nav><button onclick="show('home')">Chapters</button><button onclick="show('custom')">Custom Module</button></nav></div></header>
+<header><div class="wrap nav"><a class="logo" href="#" onclick="show('home');return false">🧬 BIOTRACE</a><nav><button onclick="show('home')">Chapters</button><button onclick="show('custom')">Custom Module</button><button onclick="show('papers')">Previous Year Papers</button></nav></div></header>
 <main class="wrap">
 <section id="home">
 <div class="hero"><h1>NEET Biology MCQ Practice</h1><p>3,800 MCQs • 19 Chapters • Class XI • By Dr Prince Namdeo</p><p class="sub">Trace Every Line. Master Every Concept.</p>
-<button class="primary big" onclick="show('custom')">🎯 Create Custom Module</button></div>
+<button class="primary big" onclick="show('custom')">🎯 Create Custom Module</button> <button class="big" onclick="show('papers')">📄 Previous Year Papers</button></div>
 <h2>Chapter-wise Practice</h2><div id="chapters" class="grid"></div>
 </section>
+<section id="papers" class="hidden"><h1>NEET Previous Year Papers</h1>
+<p class="sub">Attempt the full paper here (Physics + Chemistry + Biology) with exam timer, +4/−1 marking and subject-wise result — or download the paper PDF + official NTA answer key. Section B years: attempt any 10 of 15 per subject, first 10 evaluated.</p>
+<div id="paperCards" class="grid"></div></section>
 <section id="custom" class="hidden"><h1>Custom Module</h1>
 <div class="card"><label>Module name <input id="modName" value="My Custom Module"></label>
 <h3>Select chapters</h3><div class="row"><button onclick="selectAll(true)">Select all</button><button onclick="selectAll(false)">Clear</button><span id="pool"></span></div>
